@@ -200,5 +200,6 @@ _Nothing recorded yet._
 | M.RLY-T177 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
 | M.RLY-T178 | 2026-12-03 | fix | closed | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | d5a3b85 |
 | M.RLY-T179 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
-| M.RLY-T180 | 2026-12-15 | chore | open | Rename MindAttic.Relay to MindAttic.MessageBus (repo, folder, projects, namespaces, docs, wiki, Launcher, ticket prefix) and cut scope to app-to-app messaging; cross-machine joining belongs to Helm's mesh/rendezvous (owner, 2026-12-15) | — |
-| M.RLY-T181 | 2026-12-15 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| M.RLY-T180 | 2026-12-15 | chore | closed | Rename MindAttic.Relay to MindAttic.MessageBus (repo, folder, projects, namespaces, docs, wiki, Launcher, ticket prefix) and cut scope to app-to-app messaging; cross-machine joining belongs to Helm's mesh/rendezvous (owner, 2026-12-15) | 395dadd e922d52 |
+| M.RLY-T181 | 2026-12-15 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| M.RLY-T182 | 2026-12-15 | feature | open | Intake works as one: wire its features together and prove the epic's acceptance end to end | — |
