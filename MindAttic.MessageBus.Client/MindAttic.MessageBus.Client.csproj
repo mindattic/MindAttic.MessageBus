@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>MindAttic.MessageBus.Client</RootNamespace>
+    <PackageId>MindAttic.MessageBus.Client</PackageId>
+    <Description>MindAttic.MessageBus client: one NATS connection per app with its Vault credential, background connect and reconnect with backoff, never blocking or throwing while the message bus is offline.</Description>
+    <Version>0.1.0</Version>
+    <PackageTags>mindattic;messagebus;nats;client</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="MindAttic.MessageBus.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MindAttic.Vault" Version="9.0.0" />
+    <PackageReference Include="NATS.Client.Core" Version="3.4.1" />
+    <PackageReference Include="NATS.Client.JetStream" Version="3.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MindAttic.MessageBus.Contracts\MindAttic.MessageBus.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

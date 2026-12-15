@@ -39,8 +39,8 @@ $ErrorActionPreference = 'Stop'
 
 # The override block: every key is optional; delete what you don't need. See deploy-lib.ps1's header for each key.
 $Override = @{
-    Exe  = 'relay.exe'
-    Plan = @{ Kind = 'dotnet'; Projects = @("$PSScriptRoot\MindAttic.Relay.Cli\MindAttic.Relay.Cli.csproj") }
+    Exe  = 'mbus.exe'
+    Plan = @{ Kind = 'dotnet'; Projects = @("$PSScriptRoot\MindAttic.MessageBus.Cli\MindAttic.MessageBus.Cli.csproj") }
 }
 
 function Find-DeployLib {

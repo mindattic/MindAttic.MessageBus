@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MindAttic.MessageBus.Cli/MindAttic.MessageBus.Cli.csproj" />
+  <Project Path="MindAttic.MessageBus.Client/MindAttic.MessageBus.Client.csproj" />
+  <Project Path="MindAttic.MessageBus.Contracts/MindAttic.MessageBus.Contracts.csproj" />
+  <Project Path="MindAttic.MessageBus.Tests/MindAttic.MessageBus.Tests.csproj" />
+</Solution>
