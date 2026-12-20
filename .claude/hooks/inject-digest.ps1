@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Claude Code SessionStart hook for MindAttic.Relay - injects docs/BIBLE.digest.md as
+    Claude Code SessionStart hook for MindAttic.MessageBus - injects docs/BIBLE.digest.md as
     authoritative context.
 
 .DESCRIPTION
@@ -26,7 +26,7 @@ try {
 
     $preamble = @"
 [MindAttic Codex - AUTHORITATIVE PROJECT CONTEXT]
-The following digest is the source of truth for MindAttic.Relay (code: M.RLY). It is generated from
+The following digest is the source of truth for MindAttic.MessageBus (code: M.RLY). It is generated from
 docs/BIBLE.md. Treat its laws (M.RLY-LAW-n) and the inherited MindAttic House Rules (HOUSE-LAW-n) as
 binding. Full detail lives in docs/BIBLE.md and docs/USER_STORIES.md.
 
